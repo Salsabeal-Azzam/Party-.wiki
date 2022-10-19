@@ -5,4 +5,4 @@ This app allows users to know all information about the party.
 
 In This project I used HTML , CSS , bootstrap ,JavaScript and jQuery .
 
-You can found website from here [Registration](https://salsabeal-azzam.github.io/Registration/)
+You can found website from here [Party](https://salsabeal-azzam.github.io/Party-/)
